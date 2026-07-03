@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dekode — Digital Innovation & Technology Solutions</title>
+  <meta name="description" content="Dekode is a full-spectrum digital innovation company offering AI, Software, Hardware, GEO, Digital Marketing and Influencer Marketing solutions." />
+  <meta name="theme-color" content="#050508" />
+  <link rel="icon" type="image/png" href="dekode-logo-white.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav id="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" href="#home">
+      <img src="dekode-logo-white.png" alt="Dekode" />
+    </a>
+    <ul class="nav-links">
+      <li><button class="nav-link active" data-target="home">Home</button></li>
+      <li><button class="nav-link" data-target="about">About Us</button></li>
+      <li><button class="nav-link" data-target="services">Services</button></li>
+      <li><button class="nav-link" data-target="products">Products</button></li>
+      <li><button class="nav-link" data-target="clients">Clients</button></li>
+      <li><button class="nav-link" data-target="blogs">Blogs</button></li>
+      <li><button class="nav-link" data-target="contact">Contact Us</button></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        Get Started
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<div class="mobile-drawer" id="mobileDrawer">
+  <button class="close-btn" id="drawerClose">&#x2715;</button>
+  <img src="dekode-logo-white.png" alt="Dekode" class="mobile-drawer-logo" />
+  <button class="mobile-nav-link active" data-target="home">Home</button>
+  <button class="mobile-nav-link" data-target="about">About Us</button>
+  <button class="mobile-nav-link" data-target="services">Services</button>
+  <button class="mobile-nav-link" data-target="products">Products</button>
+  <button class="mobile-nav-link" data-target="clients">Clients</button>
+  <button class="mobile-nav-link" data-target="blogs">Blogs</button>
+  <button class="mobile-nav-link" data-target="contact">Contact Us</button>
+  <button class="btn-primary" style="margin-top:20px;border-radius:12px;justify-content:center;"
+          onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    Get Started
+  </button>
+</div>
+
+
+<section id="home" class="banner-section">
+
+  <div class="banner-progress-bar">
+    <div class="banner-progress-fill" id="bannerProgress"></div>
+  </div>
+
+  <!-- Binary rain canvas -->
+  <canvas id="hero-canvas"></canvas>
+
+  <!-- ============ SLIDE 1 ============ -->
+  <div class="bslide active" id="bslide-0">
+    <div class="bslide-bg" style="background-image:url('https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+    <div class="bslide-overlay" style="background:linear-gradient(105deg,rgba(5,5,8,0.92) 0%,rgba(5,5,8,0.7) 60%,rgba(5,5,8,0.2) 100%)"></div>
+
+    <!-- Floating badge top-right -->
+    <div class="bslide-badge">
+      <div class="badge-dot" style="background:#00d4ff"></div>
+      Live Projects
+    </div>
+
+    <div class="bslide-content">
+      <div class="bslide-num">01</div>
+      <span class="bslide-tag" style="color:#00d4ff;border-color:rgba(0,212,255,0.4)">
+        Digital Innovation
+      </span>
+      <h1 class="bslide-heading">
+        Dekode the<br>
+        <span style="background:linear-gradient(135deg,#00d4ff,#0066ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Future</span>
+        <span style="color:#fff"> with</span><br>
+        <span style="color:#fff">Technology</span>
+      </h1>
+      <p class="bslide-sub">We craft cutting-edge digital solutions that transform businesses — from AI-powered automation to full-stack software engineering and creative marketing.</p>
+      <div class="bslide-btns">
+        <button class="btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+          Explore Services
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-outline" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+          Learn More
+        </button>
+      </div>
+      <div class="bslide-stats">
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#00d4ff">150+</span>
+          <span class="bstat-label">Clients</span>
+        </div>
+        <div class="bslide-stat-divider"></div>
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#00d4ff">6+</span>
+          <span class="bstat-label">Services</span>
+        </div>
+        <div class="bslide-stat-divider"></div>
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#00d4ff">5+</span>
+          <span class="bstat-label">Years Exp.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right side floating card -->
+    <div class="bslide-floatcard" style="border-color:rgba(0,212,255,0.2)">
+      <div class="floatcard-icon" style="color:#00d4ff">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+      </div>
+      <div class="floatcard-title">Digital Growth</div>
+      <div class="floatcard-val" style="color:#00d4ff">+240% ROI</div>
+      <div class="floatcard-bar"><div style="width:78%;background:#00d4ff"></div></div>
+      <div class="floatcard-note">Average client growth</div>
+    </div>
+  </div>
+
+  <!-- ============ SLIDE 2 ============ -->
+  <div class="bslide" id="bslide-1">
+    <div class="bslide-bg" style="background-image:url('https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+    <div class="bslide-overlay" style="background:linear-gradient(105deg,rgba(5,5,8,0.93) 0%,rgba(5,5,8,0.72) 60%,rgba(5,5,8,0.15) 100%)"></div>
+
+    <div class="bslide-badge">
+      <div class="badge-dot" style="background:#0066ff"></div>
+      AI Powered
+    </div>
+
+    <div class="bslide-content">
+      <div class="bslide-num">02</div>
+      <span class="bslide-tag" style="color:#0066ff;border-color:rgba(0,102,255,0.4)">
+        AI Solutions
+      </span>
+      <h1 class="bslide-heading">
+        Intelligence.<br>
+        <span style="background:linear-gradient(135deg,#0066ff,#00d4ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Amplified</span><br>
+        <span style="color:#fff">Beyond Limits.</span>
+      </h1>
+      <p class="bslide-sub">Harness the power of Artificial Intelligence and Machine Learning to unlock insights, automate workflows, and drive exponential growth for your business.</p>
+      <div class="bslide-btns">
+        <button class="btn-primary" style="background:linear-gradient(135deg,#0066ff,#00d4ff)" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+          Discover AI
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+          Talk to Us
+        </button>
+      </div>
+      <div class="bslide-stats">
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#0066ff">LLM</span>
+          <span class="bstat-label">Integration</span>
+        </div>
+        <div class="bslide-stat-divider"></div>
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#0066ff">NLP</span>
+          <span class="bstat-label">Solutions</span>
+        </div>
+        <div class="bslide-stat-divider"></div>
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#0066ff">CV</span>
+          <span class="bstat-label">Vision AI</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bslide-floatcard" style="border-color:rgba(0,102,255,0.2)">
+      <div class="floatcard-icon" style="color:#0066ff">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/><path d="M12 14c-6 0-8 2-8 4v1h16v-1c0-2-2-4-8-4z"/><line x1="12" y1="10" x2="12" y2="14"/></svg>
+      </div>
+      <div class="floatcard-title">AI Models Deployed</div>
+      <div class="floatcard-val" style="color:#0066ff">50+ Models</div>
+      <div class="floatcard-bar"><div style="width:88%;background:#0066ff"></div></div>
+      <div class="floatcard-note">Across 30+ industries</div>
+    </div>
+  </div>
+
+  <!-- ============ SLIDE 3 ============ -->
+  <div class="bslide" id="bslide-2">
+    <div class="bslide-bg" style="background-image:url('https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+    <div class="bslide-overlay" style="background:linear-gradient(105deg,rgba(5,5,8,0.93) 0%,rgba(5,5,8,0.72) 60%,rgba(5,5,8,0.1) 100%)"></div>
+
+    <div class="bslide-badge">
+      <div class="badge-dot" style="background:#00ffa0"></div>
+      Growth Focused
+    </div>
+
+    <div class="bslide-content">
+      <div class="bslide-num">03</div>
+      <span class="bslide-tag" style="color:#00ffa0;border-color:rgba(0,255,160,0.4)">
+        Growth Marketing
+      </span>
+      <h1 class="bslide-heading">
+        Scale Your<br>
+        <span style="background:linear-gradient(135deg,#00ffa0,#00d4ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Brand</span>
+        <span style="color:#fff"> to</span><br>
+        <span style="color:#fff">New Heights.</span>
+      </h1>
+      <p class="bslide-sub">From Influencer Marketing to GEO and Digital Strategy — we build campaigns that convert audiences into loyal customers and grow revenue at scale.</p>
+      <div class="bslide-btns">
+        <button class="btn-primary" style="background:linear-gradient(135deg,#00ffa0,#00d4ff);color:#050508" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+          Start Growing
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-outline" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+          Our Services
+        </button>
+      </div>
+      <div class="bslide-stats">
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#00ffa0">GEO</span>
+          <span class="bstat-label">Optimised</span>
+        </div>
+        <div class="bslide-stat-divider"></div>
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#00ffa0">ROI</span>
+          <span class="bstat-label">Maximised</span>
+        </div>
+        <div class="bslide-stat-divider"></div>
+        <div class="bslide-stat">
+          <span class="bstat-num" style="color:#00ffa0">SEO</span>
+          <span class="bstat-label">Driven</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bslide-floatcard" style="border-color:rgba(0,255,160,0.2)">
+      <div class="floatcard-icon" style="color:#00ffa0">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <div class="floatcard-title">Influencer Reach</div>
+      <div class="floatcard-val" style="color:#00ffa0">10M+ People</div>
+      <div class="floatcard-bar"><div style="width:92%;background:#00ffa0"></div></div>
+      <div class="floatcard-note">Monthly campaign reach</div>
+    </div>
+  </div>
+
+  <!-- ============ LEFT ARROW ============ -->
+  <button class="banner-arrow banner-arrow-left" id="bannerPrev" aria-label="Previous">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  </button>
+
+  <!-- ============ RIGHT ARROW ============ -->
+  <button class="banner-arrow banner-arrow-right" id="bannerNext" aria-label="Next">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </button>
+
+  <!-- ============ BOTTOM CONTROLS ============ -->
+  <div class="banner-controls">
+    <button class="banner-dot-item active" data-slide="0">
+      <span class="bdot"></span>
+      <span class="bdot-label">Innovation</span>
+    </button>
+    <button class="banner-dot-item" data-slide="1">
+      <span class="bdot"></span>
+      <span class="bdot-label">AI Solutions</span>
+    </button>
+    <button class="banner-dot-item" data-slide="2">
+      <span class="bdot"></span>
+      <span class="bdot-label">Marketing</span>
+    </button>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="banner-scroll-hint">
+    <div class="scroll-mouse">
+      <div class="scroll-wheel"></div>
+    </div>
+    <span>Scroll Down</span>
+  </div>
+
+</section>
+<section id="about">
+  <div class="about-container">
+    <div>
+      <div class="reveal-left">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="about-heading">
+          We <span class="gradient-text">Dekode</span><br>Complex Problems
+        </h2>
+      </div>
+      <p class="about-text reveal-left" style="transition-delay:0.1s">
+        Dekode is a full-spectrum digital innovation company. We partner with businesses of all sizes to design, build, and scale transformative technology — from software and AI to hardware and marketing.
+      </p>
+      <p class="about-text reveal-left" style="transition-delay:0.2s;color:#475569">
+        Our multidisciplinary team combines engineering rigor with creative boldness. We don't just deliver projects — we build long-term relationships rooted in trust, transparency, and tangible outcomes.
+      </p>
+
+      <div class="skill-bars reveal-left" style="transition-delay:0.3s">
+        <div>
+          <div class="skill-bar-info">
+            <span>Software Development</span><span>95%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="95%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-bar-info">
+            <span>Influencer Marketing</span><span>88%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="88%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-bar-info">
+            <span>Digital Marketing</span><span>92%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="92%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-bar-info">
+            <span>Hardware Solutions</span><span>80%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="about-right">
+      <div class="stats-grid reveal-right">
+        <div class="glass-card stat-card">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-num">6+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Team Members</div>
+        </div>
+      </div>
+
+      <div class="values-grid reveal-right" style="transition-delay:0.2s">
+        <div class="glass-card value-card">
+          <div class="value-icon">🎯</div>
+          <h4>Mission</h4>
+          <p>Empowering businesses through innovative technology that drives real, measurable results.</p>
+        </div>
+        <div class="glass-card value-card">
+          <div class="value-icon">👁️</div>
+          <h4>Vision</h4>
+          <p>To be the leading digital transformation partner for enterprises across every industry.</p>
+        </div>
+        <div class="glass-card value-card">
+          <div class="value-icon">⚡</div>
+          <h4>Innovation</h4>
+          <p>We live at the intersection of creativity and cutting-edge tech — always building what's next.</p>
+        </div>
+        <div class="glass-card value-card">
+          <div class="value-icon">🏆</div>
+          <h4>Excellence</h4>
+          <p>Every project is crafted to the highest standard with precision, passion, and purpose.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SERVICES SECTION
+     ============================================================ -->
+<section id="services">
+  <div class="services-container">
+    <div class="section-header reveal">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-heading">Our <span class="gradient-text">Services</span></h2>
+      <p class="section-sub">Six powerful capabilities, one unified team. We cover the full spectrum of digital innovation so you don't have to look anywhere else.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 1. Digital Marketing & AI -->
+      <div class="glass-card service-card srv-card" style="--accent:#00d4ff">
+        <div class="service-top">
+          <div class="service-icon-ring" style="color:#00d4ff">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          </div>
+          <span class="service-badge" style="color:#00d4ff;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.25)">AI-Powered</span>
+        </div>
+        <h3 class="service-title">Digital Marketing &amp; AI</h3>
+        <p class="service-desc">Data-driven campaigns powered by AI. We combine SEO, PPC, social media, and AI analytics to maximize ROI and accelerate your digital presence.</p>
+        <div class="service-tags">
+          <span class="service-tag">SEO &amp; SEM</span>
+          <span class="service-tag">AI Analytics</span>
+          <span class="service-tag">Social Media</span>
+          <span class="service-tag">Content Strategy</span>
+        </div>
+        <div class="service-link" style="color:#00d4ff">
+          Learn more
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+        <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#00d4ff,transparent);opacity:0;transition:opacity 0.3s" class="card-line"></div>
+      </div>
+
+      <!-- 2. Software -->
+      <div class="glass-card service-card srv-card" style="--accent:#0066ff">
+        <div class="service-top">
+          <div class="service-icon-ring" style="color:#0066ff;border-color:rgba(0,102,255,0.3);background:rgba(0,102,255,0.1)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <span class="service-badge" style="color:#0066ff;background:rgba(0,102,255,0.1);border:1px solid rgba(0,102,255,0.25)">Engineering</span>
+        </div>
+        <h3 class="service-title">Software Development</h3>
+        <p class="service-desc">End-to-end software engineering — from MVPs to enterprise platforms. Web apps, mobile apps, APIs, cloud infrastructure and everything in between.</p>
+        <div class="service-tags">
+          <span class="service-tag">Web &amp; Mobile</span>
+          <span class="service-tag">APIs</span>
+          <span class="service-tag">Cloud</span>
+          <span class="service-tag">DevOps</span>
+        </div>
+        <div class="service-link" style="color:#0066ff">
+          Learn more
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- 3. Hardware -->
+      <div class="glass-card service-card srv-card" style="--accent:#ff6b35">
+        <div class="service-top">
+          <div class="service-icon-ring" style="color:#ff6b35;border-color:rgba(255,107,53,0.3);background:rgba(255,107,53,0.1)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="2" x2="9" y2="4"/><line x1="15" y1="2" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="22"/><line x1="15" y1="20" x2="15" y2="22"/><line x1="20" y1="9" x2="22" y2="9"/><line x1="20" y1="14" x2="22" y2="14"/><line x1="2" y1="9" x2="4" y2="9"/><line x1="2" y1="14" x2="4" y2="14"/></svg>
+          </div>
+          <span class="service-badge" style="color:#ff6b35;background:rgba(255,107,53,0.1);border:1px solid rgba(255,107,53,0.25)">Physical Tech</span>
+        </div>
+        <h3 class="service-title">Hardware Solutions</h3>
+        <p class="service-desc">Custom hardware design, embedded systems, IoT devices, and electronic prototyping. We bridge the gap between digital software and the physical world.</p>
+        <div class="service-tags">
+          <span class="service-tag">IoT Devices</span>
+          <span class="service-tag">Embedded Systems</span>
+          <span class="service-tag">PCB Design</span>
+          <span class="service-tag">Prototyping</span>
+        </div>
+        <div class="service-link" style="color:#ff6b35">
+          Learn more
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- 4. AI Solutions -->
+      <div class="glass-card service-card srv-card" style="--accent:#a855f7">
+        <div class="service-top">
+          <div class="service-icon-ring" style="color:#a855f7;border-color:rgba(168,85,247,0.3);background:rgba(168,85,247,0.1)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="12" r="10"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <span class="service-badge" style="color:#a855f7;background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.25)">Intelligent</span>
+        </div>
+        <h3 class="service-title">AI Solutions</h3>
+        <p class="service-desc">Custom AI models, LLM integrations, computer vision, NLP, and intelligent automation. We build AI that actually solves your real business problems.</p>
+        <div class="service-tags">
+          <span class="service-tag">LLM Integration</span>
+          <span class="service-tag">Computer Vision</span>
+          <span class="service-tag">NLP &amp; Chatbots</span>
+          <span class="service-tag">ML Models</span>
+        </div>
+        <div class="service-link" style="color:#a855f7">
+          Learn more
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- 5. GEO -->
+      <div class="glass-card service-card srv-card" style="--accent:#00ffa0">
+        <div class="service-top">
+          <div class="service-icon-ring" style="color:#00ffa0;border-color:rgba(0,255,160,0.3);background:rgba(0,255,160,0.1)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <span class="service-badge" style="color:#00ffa0;background:rgba(0,255,160,0.1);border:1px solid rgba(0,255,160,0.25)">Future SEO</span>
+        </div>
+        <h3 class="service-title">GEO</h3>
+        <p class="service-desc">Generative Engine Optimization — future-proof your brand in AI-powered search. We optimize your content to rank in ChatGPT, Gemini, and AI search engines.</p>
+        <div class="service-tags">
+          <span class="service-tag">AI Search</span>
+          <span class="service-tag">Content Optimization</span>
+          <span class="service-tag">Brand Authority</span>
+          <span class="service-tag">LLM Visibility</span>
+        </div>
+        <div class="service-link" style="color:#00ffa0">
+          Learn more
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- 6. Influencer Marketing -->
+      <div class="glass-card service-card srv-card" style="--accent:#ff3d87">
+        <div class="service-top">
+          <div class="service-icon-ring" style="color:#ff3d87;border-color:rgba(255,61,135,0.3);background:rgba(255,61,135,0.1)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span class="service-badge" style="color:#ff3d87;background:rgba(255,61,135,0.1);border:1px solid rgba(255,61,135,0.25)">Creator Economy</span>
+        </div>
+        <h3 class="service-title">Influencer Marketing</h3>
+        <p class="service-desc">Strategic influencer campaigns that drive authentic engagement. From nano to macro influencers — we identify, connect, and manage partnerships that convert.</p>
+        <div class="service-tags">
+          <span class="service-tag">Creator Discovery</span>
+          <span class="service-tag">Campaign Strategy</span>
+          <span class="service-tag">Performance Tracking</span>
+          <span class="service-tag">ROI Reporting</span>
+        </div>
+        <div class="service-link" style="color:#ff3d87">
+          Learn more
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="services-cta reveal">
+      <h3>Ready to Dekode your challenges?</h3>
+      <p>Let's build something extraordinary together.</p>
+      <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        Start a Project
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRODUCTS SECTION
+     ============================================================ -->
+<section id="products">
+  <div class="products-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Our Products</span>
+      <h2 class="section-heading">Innovative <span class="gradient-text">Solutions</span> Built for You</h2>
+      <p class="section-sub">Explore our flagship products designed to solve real-world challenges with cutting-edge technology.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="glass-card product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg?auto=compress&cs=tinysrgb&w=600" alt="First Schooling" />
+        </div>
+        <div class="product-body">
+          <span class="product-tag" style="background:rgba(0,212,255,0.15);color:#00d4ff;">First &amp; Schooling</span>
+          <h3 class="product-title">First Schooling </h3>
+          <p class="product-desc">FirstSchooling is a complete Preschool Ecosystem offering smart school management solutions, customized educational content, kindergarten books, activity books, worksheets, learning kits, and digital resources. We empower schools, teachers, students, and parents with innovative tools that create a seamless learning experience and support quality early childhood education. </p>
+          <button class="btn-outline product-btn">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="glass-card product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dekode Cloud" />
+        </div>
+        <div class="product-body">
+          <span class="product-tag" style="background:rgba(0,102,255,0.15);color:#0066ff;">Web &amp; AI</span>
+          <h3 class="product-title">Web Builder AI</h3>
+          <p class="product-desc"> Web Builder AI is a smart AI-powered platform that helps businesses create modern and responsive websites with ease. Designed for startups, brands, and creators, it offers fast design generation, clean layouts, mobile-first performance, and easy customization.
+
+From business websites to landing pages and portfolios, Web Builder AI makes website creation faster, smarter, and more efficient with powerful AI-driven automation.</p>
+          <button class="btn-outline product-btn">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="glass-card product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/11035539/pexels-photo-11035539.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Smart IoT Hub" />
+        </div>
+        <div class="product-body">
+          <span class="product-tag" style="background:rgba(255,107,53,0.15);color:#ff6b35;">Hardware &amp; IoT</span>
+          <h3 class="product-title">Smart IoT Hub</h3>
+          <p class="product-desc">Centralized device management platform for IoT ecosystems. Monitor, control, and analyze connected devices from a single dashboard.</p>
+          <button class="btn-outline product-btn">Learn More →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="clients">
+  <div class="clients-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Trusted Partners</span>
+      <h2 class="section-heading">Our <span class="gradient-text">Clients</span></h2>
+      <p class="section-sub">We're proud to work with forward-thinking organizations across industries. Here are some of the brands that trust us.</p>
+    </div>
+
+    <div class="clients-grid">
+      <!-- Client 1 -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="dekhlay.png" alt="dekhlay" class="client-logo-img" />
+        </div>
+        <h4 class="client-name">Dekhlay</h4>
+        <button class="client-btn">View →</button>
+      </div>
+
+      <!-- Client 2 -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="krishna-ganga-sewa.png" alt="krishna-ganga-sewa" class="client-logo-img"  />
+        </div>
+        <h4 class="client-name">Krishna Ganga Sewa Sansthan</h4>
+        <!-- <span class="client-industry">Healthcare</span> -->
+        <button class="client-btn">View →</button>
+      </div>
+
+      <!-- Client 3 -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="KapsVeda.jpg.jpeg" alt="KapsVeda" class="client-logo-img" />
+        </div>
+        <h4 class="client-name">Kaps Veda</h4>
+        <!-- <span class="client-industry">Finance</span> -->
+        <button class="client-btn">View →</button>
+      </div>
+
+      <!-- Client 4 -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="nakulayurveda.jpg.jpeg" alt="LogiSmart" class="client-logo-img" />
+        </div>
+        <h4 class="client-name">Nakul Ayurveda</h4>
+        <button class="client-btn">View →</button>
+      </div>
+
+      <!-- Client 5 -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="GarbhKendra-Logo-TM.png" alt="Garbh Kendra" class="client-logo-img" />
+        </div>
+        <h4 class="client-name">Garbh Kendra</h4>
+        <button class="client-btn">View →</button>
+      </div>
+
+      <!-- Client 6 -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="GSVM.png" alt="GSVM" class="client-logo-img" />
+        </div>
+        <h4 class="client-name">GSVM</h4>
+        <button class="client-btn">View →</button>
+      </div>
+
+      <!-- Client 7 — NEW -->
+      <div class="glass-card client-card">
+        <div class="client-logo-wrap">
+          <img src="krishna-ganga-sewa.png" alt="Krishna Ganga Sewa" class="client-logo-img" />
+        </div>
+        <h4 class="client-name">Krishna Ganga Sewa</h4>
+        <span class="client-industry">Sustainability</span>
+        <button class="client-btn">View →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BLOGS SECTION
+     ============================================================ -->
+<section id="blogs">
+  <div class="blogs-container">
+    <div class="blogs-header">
+      <div class="reveal">
+        <span class="section-tag">Knowledge Hub</span>
+        <h2>Latest <span class="gradient-text">Insights</span></h2>
+      </div>
+      <button class="btn-outline reveal" style="align-self:flex-start">
+        View All Posts
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </button>
+    </div>
+
+    <!-- Featured row -->
+    <div class="blogs-featured">
+      <!-- Big featured -->
+      <div class="glass-card blog-card">
+        <div class="blog-img-wrap blog-featured-img">
+          <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800" alt="AI Marketing" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-tag" style="color:#00d4ff">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            AI &amp; Technology
+          </div>
+          <h3 class="blog-title" style="-webkit-line-clamp:3">How Generative AI is Reshaping Digital Marketing in 2025</h3>
+          <p class="blog-excerpt">From personalized ad copy to predictive analytics, AI is fundamentally changing how brands connect with their audience at massive scale.</p>
+          <div class="blog-footer">
+            <span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              June 20, 2025
+            </span>
+            <span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              5 min read
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two stacked small -->
+      <div class="blog-small-side">
+        <div class="glass-card blog-card">
+          <div class="blog-img-wrap blog-small-img">
+            <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Software" />
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta-tag" style="color:#0066ff">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+              Software
+            </div>
+            <h3 class="blog-title">Building Scalable Applications: The Microservices Approach</h3>
+            <div class="blog-footer">
+              <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>June 14</span>
+              <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>7 min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card blog-card">
+          <div class="blog-img-wrap blog-small-img">
+            <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=600" alt="GEO" />
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta-tag" style="color:#00ffa0">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+              GEO
+            </div>
+            <h3 class="blog-title">GEO: The Next Frontier of Search Engine Optimization</h3>
+            <div class="blog-footer">
+              <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>June 8</span>
+              <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>6 min</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom grid -->
+    <div class="blogs-grid">
+      <div class="glass-card blog-card">
+        <div class="blog-img-wrap blog-grid-img">
+          <img src="https://images.pexels.com/photos/6177612/pexels-photo-6177612.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Influencer" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-tag" style="color:#ff3d87">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Influencer Marketing
+          </div>
+          <h3 class="blog-title">Micro vs. Macro Influencers: Which Drives Better ROI?</h3>
+          <p class="blog-excerpt">We analyzed 500+ campaigns to find out whether micro or mega creators deliver more value for your budget.</p>
+          <div class="blog-footer">
+            <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>May 30</span>
+            <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>4 min</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card blog-card">
+        <div class="blog-img-wrap blog-grid-img">
+          <img src="https://images.pexels.com/photos/3912364/pexels-photo-3912364.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hardware" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-tag" style="color:#ff6b35">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Hardware
+          </div>
+          <h3 class="blog-title">IoT in 2025: How Smart Hardware is Transforming Industries</h3>
+          <p class="blog-excerpt">From smart factories to connected healthcare — IoT-enabled hardware is delivering real-time intelligence that drives efficiency.</p>
+          <div class="blog-footer">
+            <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>May 22</span>
+            <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>8 min</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card blog-card">
+        <div class="blog-img-wrap blog-grid-img">
+          <img src="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=600" alt="LLM" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-tag" style="color:#a855f7">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            AI Solutions
+          </div>
+          <h3 class="blog-title">Deploying Custom LLMs: A Practical Guide for Businesses</h3>
+          <p class="blog-excerpt">Everything you need to know about fine-tuning, hosting, and integrating large language models into your business workflows.</p>
+          <div class="blog-footer">
+            <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>May 15</span>
+            <span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>9 min</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+<section id="contact">
+  <div class="contact-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-heading">Let's <span class="gradient-text">Build Together</span></h2>
+      <p class="section-sub">Have a project in mind? Drop us a message and our team will get back to you within 24 hours.</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Info -->
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="contact-info-cards reveal-left">
+          <div class="glass-card contact-info-card">
+            <div class="contact-info-icon" style="color:#00d4ff">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-value">hello@dekode.com</div>
+            </div>
+          </div>
+          <div class="glass-card contact-info-card">
+            <div class="contact-info-icon" style="color:#0066ff;background:rgba(0,102,255,0.1);border-color:rgba(0,102,255,0.25)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.61 5.5 2 2 0 0 1 3.59 3.32h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3a16 16 0 0 0 6 6l1.06-.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 17.73z"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Phone</div>
+              <div class="contact-info-value">+91 98765 43210</div>
+            </div>
+          </div>
+          <div class="glass-card contact-info-card">
+            <div class="contact-info-icon" style="color:#00ffa0;background:rgba(0,255,160,0.1);border-color:rgba(0,255,160,0.25)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Location</div>
+              <div class="contact-info-value">India &mdash; Serving Worldwide</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-placeholder reveal-left" style="transition-delay:0.3s">
+          <div class="map-pin">📍</div>
+          <p>India &mdash; Serving clients worldwide</p>
+        </div>
+
+        <div class="social-row reveal-left" style="transition-delay:0.4s">
+          <button class="social-btn">LinkedIn</button>
+          <button class="social-btn">Twitter</button>
+          <button class="social-btn">Instagram</button>
+          <button class="social-btn">GitHub</button>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="glass-card contact-form-card reveal-right">
+        <div id="formWrap">
+         <form id="contactForm" data-whatsapp="919278154679">
+
+    <div class="form-row">
+        <div>
+            <label class="form-label">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                class="form-input"
+                placeholder="John Doe"
+                required>
+        </div>
+
+        <div>
+            <label class="form-label">Email</label>
+            <input
+                type="email"
+                id="email"
+                class="form-input"
+                placeholder="john@company.com"
+                required>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label">Service Interested In</label>
+
+        <select
+            id="service"
+            class="form-select"
+            required>
+
+            <option value="" disabled selected>Select a service...</option>
+            <option>Digital Marketing & AI</option>
+            <option>Software Development</option>
+            <option>Hardware Solutions</option>
+            <option>AI Solutions</option>
+            <option>GEO</option>
+            <option>Influencer Marketing</option>
+
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label">Message</label>
+
+        <textarea
+            id="message"
+            class="form-textarea"
+            placeholder="Tell us about your project, goals, and timeline..."
+            required></textarea>
+    </div>
+
+    <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+
+        <span id="btnText">Send Message</span>
+
+        <svg width="16" height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+
+    </button>
+
+</form>
+        </div>
+
+        <div class="success-state" id="successState">
+          <div class="success-check">✓</div>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+          <button class="btn-reset" id="resetBtn">Send another message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="dekode-logo-white.png" alt="Dekode" class="footer-logo" />
+        <p class="footer-desc">Dekode is your full-spectrum digital innovation partner — from AI solutions and software development to creative marketing and hardware engineering.</p>
+        <!-- <div class="footer-socials">
+          <button class="footer-social">Li</button>
+          <button class="footer-social">Tw</button>
+          <button class="footer-social">Ig</button>
+          <button class="footer-social">Gh</button>
+        </div> -->
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Partners</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#">Digital Marketing &amp; AI</a></li>
+          <li><a href="#">Software Development</a></li>
+          <li><a href="#">Hardware Solutions</a></li>
+          <li><a href="#">AI Solutions</a></li>
+          <li><a href="#">GEO</a></li>
+          <li><a href="#">Influencer Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <div class="footer-newsletter-text">
+        <h4>Stay in the loop</h4>
+        <p>Get the latest insights on tech, AI &amp; marketing.</p>
+      </div>
+      <div class="footer-newsletter-form">
+        <input type="email" placeholder="you@email.com" />
+        <button class="btn-primary">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Dekode. All rights reserved.</p>
+      <p>Crafted with precision by the Dekode team.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/919278154679?text=Hello%20Dekode,%20I%20want%20to%20know%20more%20about%20your%20services."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat on WhatsApp">
+  <span class="whatsapp-tooltip">Chat with us</span>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 32 32"
+       aria-hidden="true"
+       focusable="false">
+    <path d="M16.001 3C8.82 3 3 8.82 3 16c0 2.53.72 5 2.08 7.12L3 29l6.08-2.01A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.6c-2.11 0-4.16-.57-5.95-1.66l-.42-.25-3.61 1.19 1.18-3.52-.27-.44A10.48 10.48 0 0 1 5.5 16c0-5.79 4.71-10.5 10.5-10.5S26.5 10.21 26.5 16 21.79 26.6 16 26.6zm5.77-7.86c-.32-.16-1.91-.94-2.2-1.05-.29-.1-.5-.16-.71.16-.21.31-.82 1.05-1 1.26-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.58-1.59-.95-.84-1.59-1.88-1.78-2.2-.18-.31-.02-.48.14-.64.15-.15.32-.39.48-.58.16-.19.21-.32.32-.53.11-.21.05-.39-.03-.55-.08-.16-.71-1.71-.98-2.35-.26-.63-.52-.55-.71-.56h-.61c-.21 0-.55.08-.84.39-.29.31-1.11 1.08-1.11 2.64s1.14 3.06 1.3 3.27c.16.21 2.24 3.42 5.42 4.79.76.33 1.36.52 1.82.67.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.54.27-.76.27-1.42.19-1.54-.08-.13-.29-.21-.61-.37z"/>
+  </svg>
+</a>
+
+<!-- Updated JavaScript -->
+<script>
+/* ============================================
+   DEKODE — MAIN SCRIPT (UPDATED)
+   ============================================ */
+
+/* ---- NAVBAR ---- */
+(function () {
+  const navbar = document.getElementById('navbar');
+  const hamburger = document.getElementById('hamburger');
+  const mobileOverlay = document.getElementById('mobileOverlay');
+  const mobileDrawer = document.getElementById('mobileDrawer');
+  const closeBtn = document.getElementById('drawerClose');
+  const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
+
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+    updateActiveLink();
+  });
+
+  function openMenu() {
+    hamburger.classList.add('open');
+    mobileOverlay.classList.add('open');
+    mobileDrawer.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  
+  function closeMenu() {
+    hamburger.classList.remove('open');
+    mobileOverlay.classList.remove('open');
+    mobileDrawer.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // Toggle menu on hamburger click
+  hamburger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (mobileDrawer.classList.contains('open')) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
+  });
+
+  // Close menu on overlay click
+  mobileOverlay.addEventListener('click', closeMenu);
+  
+  // Close menu on close button click
+  closeBtn.addEventListener('click', closeMenu);
+
+  // Close menu on escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileDrawer.classList.contains('open')) {
+      closeMenu();
+    }
+  });
+
+  // Handle nav link clicks
+  navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      const target = link.dataset.target;
+      if (target) {
+        e.preventDefault();
+        const el = document.getElementById(target);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' });
+          // Close mobile menu if open
+          if (mobileDrawer.classList.contains('open')) {
+            closeMenu();
+          }
+        }
+      }
+    });
+  });
+
+  function updateActiveLink() {
+    const sections = ['home','about','services','products','clients','blogs','contact'];
+    let current = 'home';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 120) current = id;
+    });
+    document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(l => {
+      l.classList.toggle('active', l.dataset.target === current);
+    });
+  }
+  updateActiveLink();
+})();
+
+/* ---- HERO BINARY RAIN ---- */
+(function () {
+  const canvas = document.getElementById('hero-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  function resize() {
+    canvas.width = canvas.offsetWidth;
+    canvas.height = canvas.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const cols = () => Math.floor(canvas.width / 18);
+  let drops = [];
+  function initDrops() {
+    drops = Array.from({ length: cols() }, () => Math.random() * -100);
+  }
+  initDrops();
+  window.addEventListener('resize', initDrops);
+
+  function draw() {
+    ctx.fillStyle = 'rgba(5,5,8,0.06)';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = 'rgba(0,212,255,0.18)';
+    ctx.font = '12px monospace';
+    drops.forEach((y, i) => {
+      const char = Math.random() > 0.5 ? '1' : '0';
+      ctx.fillText(char, i * 18, y * 18);
+      if (y * 18 > canvas.height && Math.random() > 0.97) drops[i] = 0;
+      drops[i]++;
+    });
+  }
+  setInterval(draw, 75);
+})();
+
+/* ---- BANNER SLIDER ---- */
+(function () {
+  const total = 3;
+  const slides = Array.from({ length: total }, (_, i) => document.getElementById('bslide-' + i));
+  const dots   = document.querySelectorAll('.banner-dot-item');
+  const progress = document.getElementById('bannerProgress');
+  let current = 0;
+  let timer, progressTimer;
+  let isAnimating = false;
+
+  function resetProgress() {
+    if (progress) {
+      progress.classList.remove('running');
+      void progress.offsetWidth; // reflow
+      progress.classList.add('running');
+    }
+  }
+
+  function goTo(n) {
+    if (isAnimating) return;
+    isAnimating = true;
+
+    const prev = current;
+    current = (n + total) % total;
+
+    // Mark previous as leaving
+    slides[prev].classList.add('leaving');
+    slides[prev].classList.remove('active');
+
+    // Activate new
+    slides[current].classList.add('active');
+
+    // Update dots
+    dots[prev].classList.remove('active');
+    dots[current].classList.add('active');
+
+    // Clean up after transition
+    setTimeout(() => {
+      slides[prev].classList.remove('leaving');
+      isAnimating = false;
+    }, 1000);
+
+    // Reset progress bar
+    resetProgress();
+    restartTimer();
+  }
+
+  function restartTimer() {
+    clearTimeout(timer);
+    timer = setTimeout(() => goTo(current + 1), 6000);
+  }
+
+  // Init first slide
+  resetProgress();
+  restartTimer();
+
+  // Arrow buttons
+  const prev = document.getElementById('bannerPrev');
+  const next = document.getElementById('bannerNext');
+  if (prev) prev.addEventListener('click', () => goTo(current - 1));
+  if (next) next.addEventListener('click', () => goTo(current + 1));
+
+  // Dot buttons
+  dots.forEach((dot) => {
+    dot.addEventListener('click', () => {
+      const idx = parseInt(dot.dataset.slide);
+      if (idx !== current) goTo(idx);
+    });
+  });
+
+  // Touch / swipe
+  let touchStartX = 0;
+  const section = document.querySelector('.banner-section');
+  if (section) {
+    section.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+    section.addEventListener('touchend', e => {
+      const diff = touchStartX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 50) goTo(diff > 0 ? current + 1 : current - 1);
+    }, { passive: true });
+  }
+})();
+
+/* ---- SCROLL REVEAL ---- */
+(function () {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        // Trigger skill bars if inside
+        e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          bar.style.width = bar.dataset.width;
+        });
+      }
+    });
+  }, { threshold: 0.12 });
+
+  function observe() {
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => io.observe(el));
+  }
+  observe();
+
+  // Also stagger service cards and blog items
+  const cardIo = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const children = e.target.querySelectorAll('.srv-card, .blog-card, .product-card, .client-card');
+        children.forEach((c, i) => {
+          setTimeout(() => {
+            c.style.opacity = '1';
+            c.style.transform = 'translateY(0)';
+          }, i * 80);
+        });
+      }
+    });
+  }, { threshold: 0.05 });
+
+  const grids = document.querySelectorAll('.services-grid, .blogs-grid, .blogs-featured, .products-grid, .clients-grid');
+  grids.forEach(g => cardIo.observe(g));
+})();
+
+/* ---- SKILL BARS ---- */
+(function () {
+  const bars = document.querySelectorAll('.skill-bar-fill');
+  bars.forEach(bar => {
+    bar.style.width = '0';
+  });
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          bar.style.width = bar.dataset.width;
+        });
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const skillSection = document.querySelector('.skill-bars');
+  if (skillSection) io.observe(skillSection);
+})();
+
+/* ---- SERVICE + BLOG CARD STAGGER ---- */
+(function () {
+  function stagger(cards) {
+    if (!cards || cards.length === 0) return;
+    
+    cards.forEach((c, i) => {
+      c.style.opacity = '0';
+      c.style.transform = 'translateY(30px)';
+      c.style.transition = `opacity 0.6s ease ${i * 0.08}s, transform 0.6s ease ${i * 0.08}s`;
+    });
+    
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          cards.forEach((c, i) => {
+            setTimeout(() => {
+              c.style.opacity = '1';
+              c.style.transform = 'translateY(0)';
+            }, i * 80);
+          });
+          io.disconnect();
+        }
+      });
+    }, { threshold: 0.05 });
+
+    if (cards[0] && cards[0].parentElement) {
+      const parent = cards[0].closest('section') || cards[0].parentElement;
+      if (parent) io.observe(parent);
+    }
+  }
+
+  stagger(document.querySelectorAll('.srv-card'));
+  stagger(document.querySelectorAll('.blog-card'));
+  stagger(document.querySelectorAll('.product-card'));
+  stagger(document.querySelectorAll('.client-card'));
+})();
+
+/* ---- CONTACT FORM ---- */
+(function () {
+  const form = document.getElementById('contactForm');
+  const formWrap = document.getElementById('formWrap');
+  const successState = document.getElementById('successState');
+  const submitBtn = document.getElementById('submitBtn');
+  const spinner = document.getElementById('spinner');
+  const btnText = document.getElementById('btnText');
+  const resetBtn = document.getElementById('resetBtn');
+
+  if (!form) return;
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    spinner.style.display = 'block';
+    btnText.textContent = 'Sending...';
+    submitBtn.disabled = true;
+    
+    setTimeout(() => {
+      formWrap.style.display = 'none';
+      successState.style.display = 'block';
+      spinner.style.display = 'none';
+      btnText.textContent = 'Send Message';
+      submitBtn.disabled = false;
+    }, 1600);
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      form.reset();
+      successState.style.display = 'none';
+      formWrap.style.display = 'block';
+    });
+  }
+})();
+
+/* ---- SMOOTH SCROLL for anchor links ---- */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) { 
+      e.preventDefault(); 
+      el.scrollIntoView({ behavior: 'smooth' }); 
+      
+      // Close mobile menu if open
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      if (mobileDrawer && mobileDrawer.classList.contains('open')) {
+        const hamburger = document.getElementById('hamburger');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        hamburger.classList.remove('open');
+        mobileOverlay.classList.remove('open');
+        mobileDrawer.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    }
+  });
+});
+
+/* ======================================
+   Contact Form -> WhatsApp (UPDATED)
+====================================== */
+
+(function() {
+  const contactForm = document.getElementById("contactForm");
+  
+  if (contactForm) {
+    // Get WhatsApp number from data attribute or use default
+    const whatsappNumber = contactForm.dataset.whatsapp || '919278154679';
+    
+    contactForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      // Get form values
+      const name = document.getElementById("name")?.value || '';
+      const email = document.getElementById("email")?.value || '';
+      const service = document.getElementById("service")?.value || '';
+      const message = document.getElementById("message")?.value || '';
+      
+      // Format message
+      const text = `Hello Dekode,
+
+I am interested in your services.
+
+*Name:* ${name}
+*Email:* ${email}
+*Service:* ${service}
+*Message:*
+${message}`;
+      
+      // Create WhatsApp URL
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+      
+      // Open in new window
+      window.open(url, "_blank");
+      
+      // Reset form
+      contactForm.reset();
+      
+      // Show success message briefly
+      const submitBtn = document.getElementById('submitBtn');
+      const originalText = submitBtn?.textContent || 'Send Message';
+      if (submitBtn) {
+        submitBtn.textContent = '✓ Sent!';
+        submitBtn.style.background = '#22c55e';
+        setTimeout(() => {
+          submitBtn.textContent = originalText;
+          submitBtn.style.background = '';
+        }, 3000);
+      }
+    });
+  }
+})();
+
+/* ---- MOBILE MENU FIX - Ensure it works on all devices ---- */
+(function() {
+  // Additional fix for mobile menu on touch devices
+  document.addEventListener('touchstart', function(e) {
+    const hamburger = document.getElementById('hamburger');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    
+    // If click is outside drawer and drawer is open, close it
+    if (mobileDrawer && mobileDrawer.classList.contains('open')) {
+      const isClickInside = mobileDrawer.contains(e.target);
+      const isClickOnHamburger = hamburger && hamburger.contains(e.target);
+      
+      if (!isClickInside && !isClickOnHamburger) {
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        hamburger.classList.remove('open');
+        mobileOverlay.classList.remove('open');
+        mobileDrawer.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    }
+  }, { passive: true });
+})();
+
+/* ---- WHATSAPP BUTTON VISIBILITY FIX ---- */
+(function() {
+  function initWhatsAppButton() {
+    const whatsappBtn = document.querySelector('.whatsapp-float');
+    if (!whatsappBtn) return;
+
+    whatsappBtn.style.display = 'flex';
+    whatsappBtn.style.visibility = 'visible';
+    whatsappBtn.style.opacity = '1';
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initWhatsAppButton);
+  } else {
+    initWhatsAppButton();
+  }
+})();
+
+console.log('✅ DEKODE — All scripts initialized successfully');
+console.log('📱 Mobile menu and WhatsApp button fixes applied');
+</script>
+
+</body>
+</html>
